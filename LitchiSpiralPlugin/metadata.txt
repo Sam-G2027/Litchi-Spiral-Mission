@@ -1,0 +1,9 @@
+[general]
+name=LitchiSpiral
+qgisMinimumVersion=3.0
+description=LitchiSpiral QGIS plugin - creates a CSV file for import into Litchi
+about=LitchiSpiral QGIS plugin.This plugin allows you to click a point on a map and create a spiral  mission (CSV file) formatted to import into Litchi Hub
+version=1.10
+author=Sam Garrett
+email=sam36401@yahoo.com
+category=Vector
