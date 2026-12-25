@@ -1,4 +1,4 @@
-![Logo](https://github.com/Sam-G2027/Litchi-Spiral-Mission/blob/main/BlueSpiral.png?raw=true)
+![Logo](https://github.com/Sam-G2027/Litchi-Spiral-Mission/blob/main/BlueSpiralRnd.png?raw=true)
 
 # Litchi Spiral Mission Creator
 
