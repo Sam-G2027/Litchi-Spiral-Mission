@@ -14,7 +14,7 @@ This plugin uses Point-N-Click to select the central point on a map. The Lat/Lon
 
 ## Parameter Info:
 
-![Parameters](https://github.com/Sam-G2027/Litchi-Spiral-Mission/blob/main/Images/Parameters.jpg?raw=true)
+![Parameters](https://github.com/Sam-G2027/Litchi-Spiral-Mission/blob/main/Images/Parameters.JPG?raw=true)
 
 Measurements – Imperial or Metric
 
