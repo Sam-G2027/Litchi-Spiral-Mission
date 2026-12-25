@@ -1,0 +1,37 @@
+![Logo](https://github.com/Sam-G2027/Litchi-Spiral-Mission/blob/main/BlueSpiral.png?raw=true)
+
+# Litchi Spiral Mission Creator
+
+A plugin to create a CSV file, for import into Litchi Hub
+
+This plugin uses Point-N-Click to select the central point on a map. The Lat/Long are stored as the Point Of Interest for a spiral mission.
+
+## Steps to Use:
+
+1.  Open any QGIS project and select the Spiral Mission tool.
+2.  Click on the map to select the POI, which will open the Parameters form.
+3.  Adjust the parameters for Measurements, Radius, Number of Revolutions, Spiral direction, Speed, Altitude, etc.
+
+## Parameter Info:
+
+Measurements – Imperial or Metric
+
+Start and End Radius – Determines whether the flight will spiral from the middle out, or from the outside toward the center
+
+Revolutions – Can include partial revolutions (tenths)
+
+Segments – Num of divisions for each revolution (Waypoints per circle)
+
+Direction – Clockwise or Counter-clockwise
+
+Start bearing – Choose the angle (from North) to start the spiral
+
+Start and End Speed – Allows speed to increase (or decrease), if desired
+
+Start and End Altitude – AGL for the spiral mission (max of 400’)
+
+POI Altitude – Used to keep the camera focused (max of 400’)
+
+## Save:
+
+Click Save to export the CSV file for import into Litchi Hub.
