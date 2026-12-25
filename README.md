@@ -8,7 +8,7 @@ This plugin uses Point-N-Click to select the central point on a map. The Lat/Lon
 
 ## Steps to Use:
 
-1.  Open any QGIS project and select the Spiral Mission tool.
+1.  Open any QGIS project and select the Spiral Mission tool.              ![ToolTip](https://github.com/Sam-G2027/Litchi-Spiral-Mission/blob/main/Images/ToolBarTip.jpg?raw=true)
 2.  Click on the map to select the POI, which will open the Parameters form.
 3.  Adjust the parameters for Measurements, Radius, Number of Revolutions, Spiral direction, Speed, Altitude, etc.
 
