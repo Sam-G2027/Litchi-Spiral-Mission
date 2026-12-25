@@ -32,6 +32,14 @@ Start and End Altitude – AGL for the spiral mission (max of 400’)
 
 POI Altitude – Used to keep the camera focused (max of 400’)
 
+### By adjusting the parameters, you can create spiral missions that:
+
+- spiral UP and OUT / UP and IN
+- spiral DOWN and IN / DOWN and OUT
+- spirals that are flat
+- tight vertical spiral up (or down)
+- start slow and get faster (or the reverse)
+
 ## Save:
 
 Click Save to export the CSV file for import into Litchi Hub.
