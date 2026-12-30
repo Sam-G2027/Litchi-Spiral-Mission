@@ -43,49 +43,6 @@ MPH_TO_KMH = 1.609344
 FIRST_WAYPOINT_CURVE_SIZE_FT = 0.656168
 
 
-def create_icon_png(path):
-    """Draw and save a simple spiral/POI toolbar icon."""
-    image = QImage(64, 64, QImage.Format_ARGB32)
-    image.fill(Qt.transparent)
-    painter = QPainter(image)
-    painter.setRenderHint(QPainter.Antialiasing)
-
-    # Blue rounded-square background.
-    painter.setPen(Qt.NoPen)
-    painter.setBrush(QColor("#1976d2"))
-    painter.drawRoundedRect(QRectF(2, 2, 60, 60), 12, 12)
-
-    # Smooth white spiral path, with no arrowhead.
-    spiral = QPainterPath()
-    spiral.moveTo(44, 17)
-    spiral.cubicTo(56, 25, 53, 44, 40, 50)
-    spiral.cubicTo(25, 56, 12, 45, 14, 31)
-    spiral.cubicTo(16, 17, 31, 11, 41, 18)
-    spiral.cubicTo(51, 25, 47, 38, 38, 42)
-    spiral.cubicTo(29, 46, 22, 39, 24, 32)
-    spiral.cubicTo(25, 26, 31, 24, 36, 28)
-
-    painter.setBrush(Qt.NoBrush)
-    painter.setPen(
-        QPen(
-            QColor("#ffffff"),
-            3.5,
-            Qt.SolidLine,
-            Qt.RoundCap,
-            Qt.RoundJoin,
-        )
-    )
-    painter.drawPath(spiral)
-
-    # POI marker.
-    painter.setBrush(QColor("#ffeb3b"))
-    painter.setPen(QPen(QColor("#ffffff"), 1.5))
-    painter.drawEllipse(QPointF(35, 32), 3.5, 3.5)
-
-    painter.end()
-    image.save(path, "PNG")
-
-
 def destination(lat_deg, lon_deg, bearing_deg, distance_m):
     """Return destination latitude/longitude for a bearing and distance."""
     lat1 = math.radians(lat_deg)
@@ -157,7 +114,7 @@ class LitchiSpiral:
         self.dlg = None
 
     def initGui(self):
-        icon_path = os.path.join(self.plugin_dir, "BlueSpiral.png")
+        icon_path = os.path.join(self.plugin_dir, "BlueSpiralRnd.png")
 
         if not os.path.exists(icon_path):
             create_icon_png(icon_path)
